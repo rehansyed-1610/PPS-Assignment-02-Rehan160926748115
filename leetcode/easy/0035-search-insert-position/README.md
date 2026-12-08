@@ -49,8 +49,8 @@ Output: 4
 
 **Language:** C  
 **Runtime:** 0 ms (beats 100.00%)  
-**Memory:** 9 MB (beats 11.43%)  
-**Submitted:** 2026-11-27T16:29:01.781Z  
+**Memory:** 8.8 MB (beats 82.92%)  
+**Submitted:** 2026-11-27T15:54:41.999Z  
 
 ```c
 int searchInsert(int* nums, int numsSize, int target) {
